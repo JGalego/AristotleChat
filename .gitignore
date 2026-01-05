@@ -1,0 +1,4 @@
+.lake
+*-output.lean
+*_solution.lean
+lake-manifest.json
